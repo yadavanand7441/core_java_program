@@ -1,4 +1,4 @@
-package com.java.interview.practice1.java8;
+package com.java.interview.practice1.java8.stream;
 
 import java.util.*;
 import java.util.stream.Collectors;
