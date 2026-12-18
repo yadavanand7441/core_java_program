@@ -13,13 +13,13 @@ public class SwitchExpressionExample {
         };
         System.out.println(name);
 
-        String month = "";
+        String month = "JAN";
         String type = switch (month) {
             case "DEC", "JAN", "FEB" -> "Winter";
             case "JUN", "JUL", "AUG" -> "Summer";
             default -> "Other";
         };
-        System.out.println(month);
+        System.out.println(type);
 
     }
 
